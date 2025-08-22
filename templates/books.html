@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>書籍列表</h1>
+    {% for id in books %}
+    <p>書名:{{books[id]['name']}}</p>
+    <p>價格:{{books[id]['price']}}</p>
+    <p>參考圖片:<img src="{{books[id]['image_url']}}" alt=""></p>
+    {% endfor %}
+    <a href="https://www.books.com.tw"></a>
+
+
+</body>
+
+</html>
